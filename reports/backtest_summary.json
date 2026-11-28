@@ -1,102 +1,102 @@
 {
-  "update_time": "2026-11-28 09:53:27",
-  "total_periods": 43,
+  "update_time": "2026-11-28 21:22:12",
+  "total_periods": 44,
   "strategies": {
     "A": {
-      "count": 43,
-      "avg_front_hit": 0.698,
-      "avg_back_hit": 0.326,
-      "avg_total_hit": 1.023,
+      "count": 44,
+      "avg_front_hit": 0.727,
+      "avg_back_hit": 0.318,
+      "avg_total_hit": 1.045,
       "max_total_hit": 3,
-      "avg_distance_score": 5.98,
+      "avg_distance_score": 5.95,
       "hit_level_dist": {
-        "1": 30,
+        "1": 31,
         "0": 10,
         "2": 3
       },
       "front_hit_dist": {
         "0": 20,
         "1": 17,
-        "2": 5,
+        "2": 6,
         "3": 1
       },
       "back_hit_dist": {
         "1": 12,
         "2": 1,
-        "0": 30
+        "0": 31
       }
     },
     "B": {
-      "count": 43,
-      "avg_front_hit": 0.628,
-      "avg_back_hit": 0.256,
-      "avg_total_hit": 0.884,
+      "count": 44,
+      "avg_front_hit": 0.659,
+      "avg_back_hit": 0.25,
+      "avg_total_hit": 0.909,
       "max_total_hit": 2,
-      "avg_distance_score": 6.12,
+      "avg_distance_score": 6.09,
       "hit_level_dist": {
         "0": 17,
-        "1": 26
+        "1": 27
       },
       "front_hit_dist": {
         "0": 23,
         "1": 13,
-        "2": 7
+        "2": 8
       },
       "back_hit_dist": {
-        "0": 32,
+        "0": 33,
         "1": 11
       }
     },
     "C": {
-      "count": 43,
-      "avg_front_hit": 0.767,
-      "avg_back_hit": 0.465,
-      "avg_total_hit": 1.233,
+      "count": 44,
+      "avg_front_hit": 0.75,
+      "avg_back_hit": 0.477,
+      "avg_total_hit": 1.227,
       "max_total_hit": 3,
       "avg_distance_score": 5.77,
       "hit_level_dist": {
-        "1": 29,
+        "1": 30,
         "0": 10,
         "2": 4
       },
       "front_hit_dist": {
         "1": 21,
-        "0": 16,
+        "0": 17,
         "2": 6
       },
       "back_hit_dist": {
         "0": 26,
-        "1": 14,
+        "1": 15,
         "2": 3
       }
     },
     "D": {
-      "count": 42,
-      "avg_front_hit": 0.786,
-      "avg_back_hit": 0.357,
-      "avg_total_hit": 1.143,
+      "count": 43,
+      "avg_front_hit": 0.767,
+      "avg_back_hit": 0.372,
+      "avg_total_hit": 1.14,
       "max_total_hit": 3,
       "avg_distance_score": 5.86,
       "hit_level_dist": {
         "0": 10,
-        "1": 30,
+        "1": 31,
         "2": 2
       },
       "front_hit_dist": {
-        "0": 16,
+        "0": 17,
         "1": 21,
         "2": 3,
         "3": 2
       },
       "back_hit_dist": {
         "0": 27,
-        "1": 15
+        "1": 16
       }
     }
   },
   "factor_analysis": {
     "D": {
-      "count": 42,
+      "count": 43,
       "median_score": 41.46,
       "high_score": {
         "count": 23,
@@ -105,20 +105,20 @@
         "avg_total_hit": 1.087
       },
       "low_score": {
-        "count": 19,
-        "avg_front_hit": 1.0,
-        "avg_back_hit": 0.211,
-        "avg_total_hit": 1.211
+        "count": 20,
+        "avg_front_hit": 0.95,
+        "avg_back_hit": 0.25,
+        "avg_total_hit": 1.2
       },
       "note": "高/低评分组平均命中对比（娱乐参考），用于后续评估评分有效性"
     }
   },
   "recommendation_quality": {
-    "total_groups": 171,
-    "validated_periods": 43,
-    "avg_front_hit": 0.719,
-    "avg_back_hit": 0.351,
-    "avg_total_hit": 1.07,
+    "total_groups": 175,
+    "validated_periods": 44,
+    "avg_front_hit": 0.726,
+    "avg_back_hit": 0.354,
+    "avg_total_hit": 1.08,
     "best": {
       "issue": "26102",
       "strategy": "C-纯随机娱乐型",
