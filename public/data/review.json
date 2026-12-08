@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05 21:31:25",
+  "updated_at": "2026-12-08 03:11:35",
   "empty": false,
-  "issue": "26139",
+  "issue": "26140",
   "snapshot_status": "missing",
   "authoritative": false,
   "legacy": true,
@@ -9,40 +9,40 @@
   "recommendation": {
     "strategy": "D-综合评分型",
     "front": [
+      2,
+      11,
       14,
-      13,
-      3,
       27,
-      22
+      35
     ],
     "back": [
       7,
       12
     ],
-    "score_total": 41.72
+    "score_total": 41.64
   },
   "actual_result": {
     "front": [
-      3,
-      13,
-      17,
-      29,
-      32
+      2,
+      4,
+      12,
+      18,
+      27
     ],
     "back": [
-      4,
-      5
+      5,
+      12
     ]
   },
   "hit_count": {
     "front": 2,
-    "back": 0,
-    "total": 2,
-    "level": 1
+    "back": 1,
+    "total": 3,
+    "level": 2
   },
   "prize": {
-    "tier": null,
-    "amount": 0
+    "tier": "九等奖",
+    "amount": 5
   },
   "analysis": {
     "factor_review": {
@@ -52,7 +52,7 @@
         "status": "positive"
       },
       "heat": {
-        "value": 17.14,
+        "value": 15.86,
         "median": 15.71,
         "status": "positive"
       },
@@ -62,14 +62,14 @@
         "status": "positive"
       },
       "trend": {
-        "value": 49.04,
+        "value": 50.17,
         "median": 49.04,
         "status": "positive"
       },
       "structure": {
-        "value": 42.45,
-        "median": 42.43,
-        "status": "positive"
+        "value": 42.42,
+        "median": 42.42,
+        "status": "negative"
       }
     }
   },
@@ -90,9 +90,9 @@
       "reason": "趋势判断正常（方向判断合理）"
     },
     {
-      "type": "keep",
-      "text": "维持结构贴合",
-      "reason": "组合结构判断正常（方向判断合理）"
+      "type": "reduce",
+      "text": "降低结构贴合权重",
+      "reason": "组合结构判断偏差（相对历史中位数偏低）"
     }
   ],
   "disclaimer": "该期无不可变发布快照，复盘为 legacy 兼容（非权威，不代表当时实际发布内容）"
