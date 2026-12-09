@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08 03:11:35",
+  "updated_at": "2026-12-09 14:23:16",
   "empty": false,
-  "issue": "26140",
+  "issue": "26141",
   "snapshot_status": "missing",
   "authoritative": false,
   "legacy": true,
@@ -9,86 +9,71 @@
   "recommendation": {
     "strategy": "D-综合评分型",
     "front": [
-      2,
+      25,
       11,
       14,
-      27,
-      35
+      22,
+      21
     ],
     "back": [
-      7,
-      12
+      9,
+      7
     ],
-    "score_total": 41.64
+    "score_total": 41.71
   },
   "actual_result": {
     "front": [
+      1,
       2,
-      4,
-      12,
+      6,
       18,
-      27
+      34
     ],
     "back": [
-      5,
-      12
+      8,
+      11
     ]
   },
   "hit_count": {
-    "front": 2,
-    "back": 1,
-    "total": 3,
-    "level": 2
+    "front": 0,
+    "back": 0,
+    "total": 0,
+    "level": 0
   },
   "prize": {
-    "tier": "九等奖",
-    "amount": 5
+    "tier": null,
+    "amount": 0
   },
   "analysis": {
     "factor_review": {
       "inherit": {
         "value": 0.0,
         "median": 0.0,
-        "status": "positive"
+        "status": "neutral"
       },
       "heat": {
-        "value": 15.86,
+        "value": 16.86,
         "median": 15.71,
-        "status": "positive"
+        "status": "neutral"
       },
       "missing": {
         "value": 80.0,
         "median": 80.0,
-        "status": "positive"
+        "status": "neutral"
       },
       "trend": {
-        "value": 50.17,
-        "median": 49.04,
-        "status": "positive"
+        "value": 49.43,
+        "median": 49.05,
+        "status": "neutral"
       },
       "structure": {
-        "value": 42.42,
+        "value": 42.4,
         "median": 42.42,
         "status": "negative"
       }
     }
   },
   "next_adjustment": [
-    {
-      "type": "keep",
-      "text": "维持热号关注",
-      "reason": "热号因子指向正常（方向判断合理）"
-    },
-    {
-      "type": "keep",
-      "text": "维持遗漏补偿关注",
-      "reason": "遗漏回补正常（方向判断合理）"
-    },
-    {
-      "type": "keep",
-      "text": "维持趋势因子",
-      "reason": "趋势判断正常（方向判断合理）"
-    },
     {
       "type": "reduce",
       "text": "降低结构贴合权重",
