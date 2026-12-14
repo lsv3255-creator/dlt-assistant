@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12 16:37:26",
+  "updated_at": "2026-12-14 16:57:54",
   "empty": false,
-  "issue": "26142",
+  "issue": "26143",
   "snapshot_status": "missing",
   "authoritative": false,
   "legacy": true,
@@ -10,34 +10,34 @@
     "strategy": "D-综合评分型",
     "front": [
       25,
+      20,
       14,
       11,
-      22,
-      21
+      15
     ],
     "back": [
-      9,
-      7
+      7,
+      10
     ],
-    "score_total": 41.65
+    "score_total": 41.58
   },
   "actual_result": {
     "front": [
-      13,
-      23,
-      28,
-      31,
-      35
+      1,
+      4,
+      21,
+      25,
+      28
     ],
     "back": [
-      3,
-      9
+      6,
+      10
     ]
   },
   "hit_count": {
-    "front": 0,
+    "front": 1,
     "back": 1,
-    "total": 1,
+    "total": 2,
     "level": 1
   },
   "prize": {
@@ -52,8 +52,8 @@
         "status": "positive"
       },
       "heat": {
-        "value": 16.71,
-        "median": 15.71,
+        "value": 16.43,
+        "median": 15.86,
         "status": "positive"
       },
       "missing": {
@@ -62,12 +62,12 @@
         "status": "positive"
       },
       "trend": {
-        "value": 49.26,
-        "median": 49.05,
+        "value": 49.17,
+        "median": 49.12,
         "status": "positive"
       },
       "structure": {
-        "value": 42.4,
+        "value": 42.41,
         "median": 42.42,
         "status": "negative"
       }
