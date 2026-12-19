@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-19 07:31:37",
+  "update_time": "2026-12-19 17:55:36",
   "periods": [
     {
       "issue": "26093",
@@ -9192,76 +9192,254 @@
           "status": "negative"
         }
       }
+    },
+    {
+      "issue": "26145",
+      "strategy": "A-均衡统计型",
+      "recommend": {
+        "front": [
+          4,
+          11,
+          13,
+          22,
+          30
+        ],
+        "back": [
+          3,
+          5
+        ],
+        "score_total": null
+      },
+      "actual": {
+        "front": [
+          13,
+          16,
+          17,
+          25,
+          29
+        ],
+        "back": [
+          1,
+          10
+        ]
+      },
+      "result": {
+        "front_hit": 1,
+        "back_hit": 0,
+        "total_hit": 1,
+        "distance_score": 6
+      },
+      "factor_review": {}
+    },
+    {
+      "issue": "26145",
+      "strategy": "B-冷热组合型",
+      "recommend": {
+        "front": [
+          20,
+          22,
+          24,
+          28,
+          32
+        ],
+        "back": [
+          3,
+          12
+        ],
+        "score_total": null
+      },
+      "actual": {
+        "front": [
+          13,
+          16,
+          17,
+          25,
+          29
+        ],
+        "back": [
+          1,
+          10
+        ]
+      },
+      "result": {
+        "front_hit": 0,
+        "back_hit": 0,
+        "total_hit": 0,
+        "distance_score": 7
+      },
+      "factor_review": {}
+    },
+    {
+      "issue": "26145",
+      "strategy": "C-纯随机娱乐型",
+      "recommend": {
+        "front": [
+          13,
+          18,
+          19,
+          21,
+          26
+        ],
+        "back": [
+          2,
+          11
+        ],
+        "score_total": null
+      },
+      "actual": {
+        "front": [
+          13,
+          16,
+          17,
+          25,
+          29
+        ],
+        "back": [
+          1,
+          10
+        ]
+      },
+      "result": {
+        "front_hit": 1,
+        "back_hit": 0,
+        "total_hit": 1,
+        "distance_score": 6
+      },
+      "factor_review": {}
+    },
+    {
+      "issue": "26145",
+      "strategy": "D-综合评分型",
+      "recommend": {
+        "front": [
+          20,
+          14,
+          33,
+          15,
+          9
+        ],
+        "back": [
+          7,
+          2
+        ],
+        "score_total": 41.31
+      },
+      "actual": {
+        "front": [
+          13,
+          16,
+          17,
+          25,
+          29
+        ],
+        "back": [
+          1,
+          10
+        ]
+      },
+      "result": {
+        "front_hit": 0,
+        "back_hit": 0,
+        "total_hit": 0,
+        "distance_score": 7
+      },
+      "factor_review": {
+        "inherit": {
+          "value": 0.0,
+          "median": 0.0,
+          "status": "neutral"
+        },
+        "heat": {
+          "value": 16.29,
+          "median": 15.86,
+          "status": "neutral"
+        },
+        "missing": {
+          "value": 80.0,
+          "median": 80.0,
+          "status": "neutral"
+        },
+        "trend": {
+          "value": 47.81,
+          "median": 49.05,
+          "status": "negative"
+        },
+        "structure": {
+          "value": 42.41,
+          "median": 42.42,
+          "status": "negative"
+        }
+      }
     }
   ],
   "factor_performance": {
     "inherit": {
-      "times": 51,
+      "times": 52,
       "positive": 39,
-      "neutral": 12,
+      "neutral": 13,
       "negative": 0,
-      "score": 0.765
+      "score": 0.75
     },
     "heat": {
-      "times": 51,
+      "times": 52,
       "positive": 17,
-      "neutral": 9,
+      "neutral": 10,
       "negative": 25,
-      "score": 0.333
+      "score": 0.327
     },
     "missing": {
-      "times": 51,
+      "times": 52,
       "positive": 38,
-      "neutral": 11,
+      "neutral": 12,
       "negative": 2,
-      "score": 0.745
+      "score": 0.731
     },
     "trend": {
-      "times": 51,
+      "times": 52,
       "positive": 20,
       "neutral": 6,
-      "negative": 25,
-      "score": 0.392
+      "negative": 26,
+      "score": 0.385
     },
     "structure": {
-      "times": 51,
+      "times": 52,
       "positive": 18,
       "neutral": 10,
-      "negative": 23,
-      "score": 0.353
+      "negative": 24,
+      "score": 0.346
     }
   },
   "strategy_rank": {
     "A": {
       "avg_hit": 1.0,
       "best_hit": 3,
-      "total_distance": 312,
-      "factor_score": 0.518
+      "total_distance": 318,
+      "factor_score": 0.508
     },
     "B": {
-      "avg_hit": 0.923,
+      "avg_hit": 0.906,
       "best_hit": 2,
-      "total_distance": 316,
-      "factor_score": 0.518
+      "total_distance": 323,
+      "factor_score": 0.508
     },
     "C": {
-      "avg_hit": 1.192,
+      "avg_hit": 1.189,
       "best_hit": 3,
-      "total_distance": 302,
-      "factor_score": 0.518
+      "total_distance": 308,
+      "factor_score": 0.508
     },
     "D": {
-      "avg_hit": 1.157,
+      "avg_hit": 1.135,
       "best_hit": 3,
-      "total_distance": 298,
-      "factor_score": 0.518
+      "total_distance": 305,
+      "factor_score": 0.508
     }
   },
   "conclusion": [
-    "inherit 因素表现正常（命中率 76%）",
+    "inherit 因素表现正常（命中率 75%）",
     "heat 因素表现正常（命中率 33%）",
-    "missing 因素表现正常（命中率 74%）",
-    "trend 因素表现正常（命中率 39%）",
+    "missing 因素表现正常（命中率 73%）",
+    "trend 因素表现正常（命中率 38%）",
     "structure 因素表现正常（命中率 35%）"
   ],
   "next_review_points": []

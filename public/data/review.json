@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16 21:56:13",
+  "updated_at": "2026-12-19 17:55:40",
   "empty": false,
-  "issue": "26144",
+  "issue": "26145",
   "snapshot_status": "missing",
   "authoritative": false,
   "legacy": true,
@@ -11,34 +11,34 @@
     "front": [
       20,
       14,
-      11,
       33,
-      15
+      15,
+      9
     ],
     "back": [
       7,
-      1
+      2
     ],
-    "score_total": 41.43
+    "score_total": 41.31
   },
   "actual_result": {
     "front": [
-      11,
-      23,
-      24,
-      26,
-      31
+      13,
+      16,
+      17,
+      25,
+      29
     ],
     "back": [
-      6,
-      12
+      1,
+      10
     ]
   },
   "hit_count": {
-    "front": 1,
+    "front": 0,
     "back": 0,
-    "total": 1,
-    "level": 1
+    "total": 0,
+    "level": 0
   },
   "prize": {
     "tier": null,
@@ -49,41 +49,31 @@
       "inherit": {
         "value": 0.0,
         "median": 0.0,
-        "status": "positive"
+        "status": "neutral"
       },
       "heat": {
-        "value": 16.57,
+        "value": 16.29,
         "median": 15.86,
-        "status": "positive"
+        "status": "neutral"
       },
       "missing": {
         "value": 80.0,
         "median": 80.0,
-        "status": "positive"
+        "status": "neutral"
       },
       "trend": {
-        "value": 48.14,
+        "value": 47.81,
         "median": 49.05,
         "status": "negative"
       },
       "structure": {
-        "value": 42.4,
+        "value": 42.41,
         "median": 42.42,
         "status": "negative"
       }
     }
   },
   "next_adjustment": [
-    {
-      "type": "keep",
-      "text": "维持热号关注",
-      "reason": "热号因子指向正常（方向判断合理）"
-    },
-    {
-      "type": "keep",
-      "text": "维持遗漏补偿关注",
-      "reason": "遗漏回补正常（方向判断合理）"
-    },
     {
       "type": "reduce",
       "text": "降低趋势因子权重",
