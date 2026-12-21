@@ -4448,5 +4448,88 @@
         "sum_span_match": 100.0
       }
     }
+  },
+  {
+    "date": "2026-12-21",
+    "target_issue": "26147",
+    "strategy": "A-均衡统计型",
+    "idx": 0,
+    "front": [
+      1,
+      10,
+      23,
+      28,
+      34
+    ],
+    "back": [
+      3,
+      12
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "target_issue": "26147",
+    "strategy": "B-冷热组合型",
+    "idx": 0,
+    "front": [
+      1,
+      5,
+      15,
+      22,
+      24
+    ],
+    "back": [
+      6,
+      10
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "target_issue": "26147",
+    "strategy": "C-纯随机娱乐型",
+    "idx": 0,
+    "front": [
+      8,
+      16,
+      17,
+      20,
+      28
+    ],
+    "back": [
+      6,
+      10
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "target_issue": "26147",
+    "strategy": "D-综合评分型",
+    "idx": 0,
+    "front": [
+      10,
+      14,
+      19,
+      3,
+      33
+    ],
+    "back": [
+      4,
+      7
+    ],
+    "model_version": "C-2-D-v1",
+    "score_total": 41.46,
+    "basis": {
+      "heat": 17.0,
+      "missing": 80.0,
+      "trend": 47.69,
+      "inherit": 0.0,
+      "structure": {
+        "inherit_match": 56.26,
+        "odd_even_match": 36.0,
+        "big_small_match": 0.0,
+        "zone_match": 20.07,
+        "sum_span_match": 100.0
+      }
+    }
   }
 ]
