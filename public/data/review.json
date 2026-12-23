@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21 21:51:29",
+  "updated_at": "2026-12-23 19:43:04",
   "empty": false,
-  "issue": "26146",
+  "issue": "26147",
   "snapshot_status": "missing",
   "authoritative": false,
   "legacy": true,
@@ -12,33 +12,33 @@
       10,
       14,
       19,
-      33,
-      5
+      3,
+      33
     ],
     "back": [
-      2,
+      4,
       7
     ],
-    "score_total": 41.29
+    "score_total": 41.46
   },
   "actual_result": {
     "front": [
       2,
-      11,
-      15,
-      21,
-      25
+      17,
+      18,
+      23,
+      32
     ],
     "back": [
-      2,
+      5,
       12
     ]
   },
   "hit_count": {
     "front": 0,
-    "back": 1,
-    "total": 1,
-    "level": 1
+    "back": 0,
+    "total": 0,
+    "level": 0
   },
   "prize": {
     "tier": null,
@@ -49,50 +49,35 @@
       "inherit": {
         "value": 0.0,
         "median": 0.0,
-        "status": "positive"
+        "status": "neutral"
       },
       "heat": {
-        "value": 16.29,
-        "median": 15.86,
-        "status": "positive"
+        "value": 17.0,
+        "median": 16.0,
+        "status": "neutral"
       },
       "missing": {
         "value": 80.0,
         "median": 80.0,
-        "status": "positive"
+        "status": "neutral"
       },
       "trend": {
-        "value": 47.57,
+        "value": 47.69,
         "median": 49.04,
         "status": "negative"
       },
       "structure": {
-        "value": 42.48,
+        "value": 42.47,
         "median": 42.42,
-        "status": "positive"
+        "status": "neutral"
       }
     }
   },
   "next_adjustment": [
     {
-      "type": "keep",
-      "text": "维持热号关注",
-      "reason": "热号因子指向正常（方向判断合理）"
-    },
-    {
-      "type": "keep",
-      "text": "维持遗漏补偿关注",
-      "reason": "遗漏回补正常（方向判断合理）"
-    },
-    {
       "type": "reduce",
       "text": "降低趋势因子权重",
       "reason": "趋势判断偏差（相对历史中位数偏低）"
-    },
-    {
-      "type": "keep",
-      "text": "维持结构贴合",
-      "reason": "组合结构判断正常（方向判断合理）"
     }
   ],
   "disclaimer": "该期无不可变发布快照，复盘为 legacy 兼容（非权威，不代表当时实际发布内容）"
