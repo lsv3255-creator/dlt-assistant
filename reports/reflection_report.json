@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-26 08:15:44",
+  "update_time": "2026-12-26 18:25:08",
   "periods": [
     {
       "issue": "26093",
@@ -283,7 +283,7 @@
         },
         "trend": {
           "value": 48.93,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -461,7 +461,7 @@
         },
         "trend": {
           "value": 49.36,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -639,7 +639,7 @@
         },
         "trend": {
           "value": 49.19,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -817,7 +817,7 @@
         },
         "trend": {
           "value": 49.47,
-          "median": 49.04,
+          "median": 49.02,
           "status": "neutral"
         },
         "structure": {
@@ -995,7 +995,7 @@
         },
         "trend": {
           "value": 48.83,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -1173,7 +1173,7 @@
         },
         "trend": {
           "value": 48.81,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -1351,7 +1351,7 @@
         },
         "trend": {
           "value": 50.98,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -1529,7 +1529,7 @@
         },
         "trend": {
           "value": 49.81,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -1707,7 +1707,7 @@
         },
         "trend": {
           "value": 50.24,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -1885,7 +1885,7 @@
         },
         "trend": {
           "value": 49.22,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -2063,7 +2063,7 @@
         },
         "trend": {
           "value": 49.48,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -2241,7 +2241,7 @@
         },
         "trend": {
           "value": 48.52,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -2419,7 +2419,7 @@
         },
         "trend": {
           "value": 48.07,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -2597,7 +2597,7 @@
         },
         "trend": {
           "value": 48.22,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -2775,7 +2775,7 @@
         },
         "trend": {
           "value": 49.48,
-          "median": 49.04,
+          "median": 49.02,
           "status": "neutral"
         },
         "structure": {
@@ -2953,7 +2953,7 @@
         },
         "trend": {
           "value": 50.24,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -3131,7 +3131,7 @@
         },
         "trend": {
           "value": 50.36,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -3309,7 +3309,7 @@
         },
         "trend": {
           "value": 50.1,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -3487,7 +3487,7 @@
         },
         "trend": {
           "value": 48.59,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -3665,7 +3665,7 @@
         },
         "trend": {
           "value": 49.0,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -3843,7 +3843,7 @@
         },
         "trend": {
           "value": 49.12,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -4021,7 +4021,7 @@
         },
         "trend": {
           "value": 48.07,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -4199,7 +4199,7 @@
         },
         "trend": {
           "value": 48.48,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -4377,7 +4377,7 @@
         },
         "trend": {
           "value": 48.19,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -4555,7 +4555,7 @@
         },
         "trend": {
           "value": 49.81,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -4733,7 +4733,7 @@
         },
         "trend": {
           "value": 49.64,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -4911,7 +4911,7 @@
         },
         "trend": {
           "value": 49.74,
-          "median": 49.04,
+          "median": 49.02,
           "status": "neutral"
         },
         "structure": {
@@ -5089,7 +5089,7 @@
         },
         "trend": {
           "value": 51.33,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -5267,7 +5267,7 @@
         },
         "trend": {
           "value": 50.67,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -5445,7 +5445,7 @@
         },
         "trend": {
           "value": 49.79,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -5623,7 +5623,7 @@
         },
         "trend": {
           "value": 48.29,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -5801,7 +5801,7 @@
         },
         "trend": {
           "value": 48.21,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -5979,7 +5979,7 @@
         },
         "trend": {
           "value": 48.31,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -6157,7 +6157,7 @@
         },
         "trend": {
           "value": 49.34,
-          "median": 49.04,
+          "median": 49.02,
           "status": "neutral"
         },
         "structure": {
@@ -6335,7 +6335,7 @@
         },
         "trend": {
           "value": 48.86,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -6513,7 +6513,7 @@
         },
         "trend": {
           "value": 48.53,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -6691,7 +6691,7 @@
         },
         "trend": {
           "value": 48.12,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -6869,7 +6869,7 @@
         },
         "trend": {
           "value": 47.24,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -7047,7 +7047,7 @@
         },
         "trend": {
           "value": 48.55,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -7225,7 +7225,7 @@
         },
         "trend": {
           "value": 48.79,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -7403,7 +7403,7 @@
         },
         "trend": {
           "value": 48.57,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -7581,7 +7581,7 @@
         },
         "trend": {
           "value": 49.05,
-          "median": 49.04,
+          "median": 49.02,
           "status": "neutral"
         },
         "structure": {
@@ -7759,7 +7759,7 @@
         },
         "trend": {
           "value": 49.81,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -7937,8 +7937,8 @@
         },
         "trend": {
           "value": 49.02,
-          "median": 49.04,
-          "status": "negative"
+          "median": 49.02,
+          "status": "positive"
         },
         "structure": {
           "value": 42.45,
@@ -8115,7 +8115,7 @@
         },
         "trend": {
           "value": 48.66,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -8293,7 +8293,7 @@
         },
         "trend": {
           "value": 49.04,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -8471,7 +8471,7 @@
         },
         "trend": {
           "value": 50.17,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -8649,7 +8649,7 @@
         },
         "trend": {
           "value": 49.43,
-          "median": 49.04,
+          "median": 49.02,
           "status": "neutral"
         },
         "structure": {
@@ -8827,7 +8827,7 @@
         },
         "trend": {
           "value": 49.26,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -9005,7 +9005,7 @@
         },
         "trend": {
           "value": 49.17,
-          "median": 49.04,
+          "median": 49.02,
           "status": "positive"
         },
         "structure": {
@@ -9183,7 +9183,7 @@
         },
         "trend": {
           "value": 48.14,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -9361,7 +9361,7 @@
         },
         "trend": {
           "value": 47.81,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -9539,7 +9539,7 @@
         },
         "trend": {
           "value": 47.57,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -9717,7 +9717,7 @@
         },
         "trend": {
           "value": 47.69,
-          "median": 49.04,
+          "median": 49.02,
           "status": "negative"
         },
         "structure": {
@@ -9726,80 +9726,255 @@
           "status": "neutral"
         }
       }
+    },
+    {
+      "issue": "26148",
+      "strategy": "A-均衡统计型",
+      "recommend": {
+        "front": [
+          3,
+          11,
+          18,
+          26,
+          33
+        ],
+        "back": [
+          11,
+          12
+        ],
+        "score_total": null
+      },
+      "actual": {
+        "front": [
+          4,
+          10,
+          23,
+          28,
+          33
+        ],
+        "back": [
+          4,
+          9
+        ]
+      },
+      "result": {
+        "front_hit": 1,
+        "back_hit": 0,
+        "total_hit": 1,
+        "distance_score": 6
+      },
+      "factor_review": {}
+    },
+    {
+      "issue": "26148",
+      "strategy": "B-冷热组合型",
+      "recommend": {
+        "front": [
+          3,
+          5,
+          19,
+          20,
+          24
+        ],
+        "back": [
+          9,
+          10
+        ],
+        "score_total": null
+      },
+      "actual": {
+        "front": [
+          4,
+          10,
+          23,
+          28,
+          33
+        ],
+        "back": [
+          4,
+          9
+        ]
+      },
+      "result": {
+        "front_hit": 0,
+        "back_hit": 1,
+        "total_hit": 1,
+        "distance_score": 6
+      },
+      "factor_review": {}
+    },
+    {
+      "issue": "26148",
+      "strategy": "C-纯随机娱乐型",
+      "recommend": {
+        "front": [
+          4,
+          9,
+          10,
+          14,
+          29
+        ],
+        "back": [
+          4,
+          8
+        ],
+        "score_total": null
+      },
+      "actual": {
+        "front": [
+          4,
+          10,
+          23,
+          28,
+          33
+        ],
+        "back": [
+          4,
+          9
+        ]
+      },
+      "result": {
+        "front_hit": 2,
+        "back_hit": 1,
+        "total_hit": 3,
+        "distance_score": 4
+      },
+      "factor_review": {}
+    },
+    {
+      "issue": "26148",
+      "strategy": "D-综合评分型",
+      "recommend": {
+        "front": [
+          12,
+          10,
+          3,
+          19,
+          33
+        ],
+        "back": [
+          4,
+          7
+        ],
+        "score_total": 41.45
+      },
+      "actual": {
+        "front": [
+          4,
+          10,
+          23,
+          28,
+          33
+        ],
+        "back": [
+          4,
+          9
+        ]
+      },
+      "result": {
+        "front_hit": 2,
+        "back_hit": 1,
+        "total_hit": 3,
+        "distance_score": 4
+      },
+      "factor_review": {
+        "inherit": {
+          "value": 0.0,
+          "median": 0.0,
+          "status": "positive"
+        },
+        "heat": {
+          "value": 16.71,
+          "median": 16.0,
+          "status": "positive"
+        },
+        "missing": {
+          "value": 80.0,
+          "median": 80.0,
+          "status": "positive"
+        },
+        "trend": {
+          "value": 48.07,
+          "median": 49.02,
+          "status": "negative"
+        },
+        "structure": {
+          "value": 42.44,
+          "median": 42.42,
+          "status": "positive"
+        }
+      }
     }
   ],
   "factor_performance": {
     "inherit": {
-      "times": 54,
-      "positive": 40,
+      "times": 55,
+      "positive": 41,
       "neutral": 14,
       "negative": 0,
-      "score": 0.741
+      "score": 0.745
     },
     "heat": {
-      "times": 54,
-      "positive": 16,
+      "times": 55,
+      "positive": 17,
       "neutral": 11,
       "negative": 27,
-      "score": 0.296
+      "score": 0.309
     },
     "missing": {
-      "times": 54,
-      "positive": 39,
+      "times": 55,
+      "positive": 40,
       "neutral": 13,
       "negative": 2,
-      "score": 0.722
+      "score": 0.727
     },
     "trend": {
-      "times": 54,
-      "positive": 21,
+      "times": 55,
+      "positive": 22,
       "neutral": 6,
       "negative": 27,
-      "score": 0.389
+      "score": 0.4
     },
     "structure": {
-      "times": 54,
-      "positive": 16,
+      "times": 55,
+      "positive": 17,
       "neutral": 11,
       "negative": 27,
-      "score": 0.296
+      "score": 0.309
     }
   },
   "strategy_rank": {
     "A": {
       "avg_hit": 1.018,
       "best_hit": 3,
-      "total_distance": 329,
-      "factor_score": 0.489
+      "total_distance": 335,
+      "factor_score": 0.498
     },
     "B": {
-      "avg_hit": 0.909,
+      "avg_hit": 0.911,
       "best_hit": 2,
-      "total_distance": 335,
-      "factor_score": 0.489
+      "total_distance": 341,
+      "factor_score": 0.498
     },
     "C": {
-      "avg_hit": 1.2,
+      "avg_hit": 1.232,
       "best_hit": 3,
-      "total_distance": 319,
-      "factor_score": 0.489
+      "total_distance": 323,
+      "factor_score": 0.498
     },
     "D": {
-      "avg_hit": 1.111,
+      "avg_hit": 1.145,
       "best_hit": 3,
-      "total_distance": 318,
-      "factor_score": 0.489
+      "total_distance": 322,
+      "factor_score": 0.498
     }
   },
   "conclusion": [
     "inherit 因素表现正常（命中率 74%）",
-    "heat 因素偏弱（命中率 30%）",
-    "missing 因素表现正常（命中率 72%）",
-    "trend 因素表现正常（命中率 39%）",
-    "structure 因素偏弱（命中率 30%）"
+    "heat 因素表现正常（命中率 31%）",
+    "missing 因素表现正常（命中率 73%）",
+    "trend 因素表现正常（命中率 40%）",
+    "structure 因素表现正常（命中率 31%）"
   ],
-  "next_review_points": [
-    "关注 heat 因素指向的有效性",
-    "关注 structure 因素指向的有效性"
-  ]
+  "next_review_points": []
 }

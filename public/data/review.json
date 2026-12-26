@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23 19:43:04",
+  "updated_at": "2026-12-26 18:25:11",
   "empty": false,
-  "issue": "26147",
+  "issue": "26148",
   "snapshot_status": "missing",
   "authoritative": false,
   "legacy": true,
@@ -9,75 +9,90 @@
   "recommendation": {
     "strategy": "D-综合评分型",
     "front": [
+      12,
       10,
-      14,
-      19,
       3,
+      19,
       33
     ],
     "back": [
       4,
       7
     ],
-    "score_total": 41.46
+    "score_total": 41.45
   },
   "actual_result": {
     "front": [
-      2,
-      17,
-      18,
+      4,
+      10,
       23,
-      32
+      28,
+      33
     ],
     "back": [
-      5,
-      12
+      4,
+      9
     ]
   },
   "hit_count": {
-    "front": 0,
-    "back": 0,
-    "total": 0,
-    "level": 0
+    "front": 2,
+    "back": 1,
+    "total": 3,
+    "level": 2
   },
   "prize": {
-    "tier": null,
-    "amount": 0
+    "tier": "九等奖",
+    "amount": 5
   },
   "analysis": {
     "factor_review": {
       "inherit": {
         "value": 0.0,
         "median": 0.0,
-        "status": "neutral"
+        "status": "positive"
       },
       "heat": {
-        "value": 17.0,
+        "value": 16.71,
         "median": 16.0,
-        "status": "neutral"
+        "status": "positive"
       },
       "missing": {
         "value": 80.0,
         "median": 80.0,
-        "status": "neutral"
+        "status": "positive"
       },
       "trend": {
-        "value": 47.69,
-        "median": 49.04,
+        "value": 48.07,
+        "median": 49.02,
         "status": "negative"
       },
       "structure": {
-        "value": 42.47,
+        "value": 42.44,
         "median": 42.42,
-        "status": "neutral"
+        "status": "positive"
       }
     }
   },
   "next_adjustment": [
     {
+      "type": "keep",
+      "text": "维持热号关注",
+      "reason": "热号因子指向正常（方向判断合理）"
+    },
+    {
+      "type": "keep",
+      "text": "维持遗漏补偿关注",
+      "reason": "遗漏回补正常（方向判断合理）"
+    },
+    {
       "type": "reduce",
       "text": "降低趋势因子权重",
       "reason": "趋势判断偏差（相对历史中位数偏低）"
+    },
+    {
+      "type": "keep",
+      "text": "维持结构贴合",
+      "reason": "组合结构判断正常（方向判断合理）"
     }
   ],
   "disclaimer": "该期无不可变发布快照，复盘为 legacy 兼容（非权威，不代表当时实际发布内容）"
