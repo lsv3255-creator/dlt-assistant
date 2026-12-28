@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26 18:25:11",
+  "updated_at": "2026-12-28 23:32:10",
   "empty": false,
-  "issue": "26148",
+  "issue": "26149",
   "snapshot_status": "missing",
   "authoritative": false,
   "legacy": true,
@@ -10,39 +10,39 @@
     "strategy": "D-综合评分型",
     "front": [
       12,
-      10,
+      14,
       3,
       19,
-      33
+      27
     ],
     "back": [
-      4,
+      8,
       7
     ],
-    "score_total": 41.45
+    "score_total": 41.39
   },
   "actual_result": {
     "front": [
-      4,
-      10,
+      1,
+      15,
+      18,
       23,
-      28,
       33
     ],
     "back": [
-      4,
-      9
+      6,
+      7
     ]
   },
   "hit_count": {
-    "front": 2,
+    "front": 0,
     "back": 1,
-    "total": 3,
-    "level": 2
+    "total": 1,
+    "level": 1
   },
   "prize": {
-    "tier": "九等奖",
-    "amount": 5
+    "tier": null,
+    "amount": 0
   },
   "analysis": {
     "factor_review": {
@@ -52,9 +52,9 @@
         "status": "positive"
       },
       "heat": {
-        "value": 16.71,
+        "value": 15.71,
         "median": 16.0,
-        "status": "positive"
+        "status": "negative"
       },
       "missing": {
         "value": 80.0,
@@ -62,12 +62,12 @@
         "status": "positive"
       },
       "trend": {
-        "value": 48.07,
+        "value": 48.81,
         "median": 49.02,
         "status": "negative"
       },
       "structure": {
-        "value": 42.44,
+        "value": 42.48,
         "median": 42.42,
         "status": "positive"
       }
@@ -75,9 +75,9 @@
   },
   "next_adjustment": [
     {
-      "type": "keep",
-      "text": "维持热号关注",
-      "reason": "热号因子指向正常（方向判断合理）"
+      "type": "reduce",
+      "text": "降低热号关注权重",
+      "reason": "热号因子指向偏差（相对历史中位数偏低）"
     },
     {
       "type": "keep",
