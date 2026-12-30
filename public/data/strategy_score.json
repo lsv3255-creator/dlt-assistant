@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-28 23:32:10",
+  "updated_at": "2026-12-30 20:27:05",
   "empty": false,
   "strategies": [
     {
       "strategy": "C",
       "label": "纯随机娱乐型",
-      "total_count": 57,
-      "hit_rate": 0.178,
-      "recent_score": 1.246,
+      "total_count": 58,
+      "hit_rate": 0.18,
+      "recent_score": 1.259,
       "rank": 1
     },
     {
       "strategy": "D",
       "label": "综合评分型",
-      "total_count": 56,
-      "hit_rate": 0.163,
-      "recent_score": 1.143,
+      "total_count": 57,
+      "hit_rate": 0.165,
+      "recent_score": 1.158,
       "rank": 2
     },
     {
       "strategy": "A",
       "label": "均衡统计型",
-      "total_count": 57,
-      "hit_rate": 0.143,
-      "recent_score": 1.0,
+      "total_count": 58,
+      "hit_rate": 0.148,
+      "recent_score": 1.034,
       "rank": 3
     },
     {
       "strategy": "B",
       "label": "冷热组合型",
-      "total_count": 57,
-      "hit_rate": 0.13,
-      "recent_score": 0.912,
+      "total_count": 58,
+      "hit_rate": 0.128,
+      "recent_score": 0.897,
       "rank": 4
     }
   ],

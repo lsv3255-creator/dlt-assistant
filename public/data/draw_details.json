@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T23:32:10.032213+00:00",
+  "updated_at": "2026-12-30T20:27:05.261061+00:00",
   "issues": [
     {
       "issue": "26105",
@@ -3195,6 +3195,77 @@
         }
       },
       "source_url": "https://www.js-lottery.com/cms/post-148481.html",
+      "source_name": "江苏省体育彩票管理中心"
+    },
+    {
+      "issue": "26150",
+      "date": "2026-12-30",
+      "front": [
+        2,
+        5,
+        23,
+        32,
+        35
+      ],
+      "back": [
+        8,
+        9
+      ],
+      "sales_yuan": 307206563,
+      "jackpot_yuan": "770,571,096.30",
+      "claim_deadline": "2027-03-01",
+      "prizes": {
+        "一等奖": {
+          "basic": {
+            "winners": 7,
+            "per_ticket_yuan": 7506641,
+            "total_yuan": 52546487
+          },
+          "additional": {
+            "winners": 0,
+            "per_ticket_yuan": null,
+            "total_yuan": 0
+          }
+        },
+        "二等奖": {
+          "basic": {
+            "winners": 80,
+            "per_ticket_yuan": 223392,
+            "total_yuan": 17871360
+          },
+          "additional": {
+            "winners": 8,
+            "per_ticket_yuan": 178714,
+            "total_yuan": 1429712
+          }
+        },
+        "三等奖": {
+          "winners": 753,
+          "per_ticket_yuan": 5000,
+          "total_yuan": 3765000
+        },
+        "四等奖": {
+          "winners": 13341,
+          "per_ticket_yuan": 300,
+          "total_yuan": 4002300
+        },
+        "五等奖": {
+          "winners": 47914,
+          "per_ticket_yuan": 150,
+          "total_yuan": 7187100
+        },
+        "六等奖": {
+          "winners": 671027,
+          "per_ticket_yuan": 15,
+          "total_yuan": 10065405
+        },
+        "七等奖": {
+          "winners": 7555793,
+          "per_ticket_yuan": 5,
+          "total_yuan": 37778965
+        }
+      },
+      "source_url": "https://www.js-lottery.com/cms/post-148499.html",
       "source_name": "江苏省体育彩票管理中心"
     }
   ]

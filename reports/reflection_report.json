@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-30 09:01:55",
+  "update_time": "2026-12-30 20:27:03",
   "periods": [
     {
       "issue": "26093",
@@ -273,7 +273,7 @@
         },
         "heat": {
           "value": 17.86,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -451,7 +451,7 @@
         },
         "heat": {
           "value": 17.0,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -629,7 +629,7 @@
         },
         "heat": {
           "value": 16.86,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -807,7 +807,7 @@
         },
         "heat": {
           "value": 16.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -985,7 +985,7 @@
         },
         "heat": {
           "value": 16.14,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -1163,7 +1163,7 @@
         },
         "heat": {
           "value": 15.71,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -1341,7 +1341,7 @@
         },
         "heat": {
           "value": 16.14,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -1519,7 +1519,7 @@
         },
         "heat": {
           "value": 16.57,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -1697,7 +1697,7 @@
         },
         "heat": {
           "value": 15.71,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -1875,8 +1875,8 @@
         },
         "heat": {
           "value": 15.86,
-          "median": 16.0,
-          "status": "negative"
+          "median": 15.86,
+          "status": "positive"
         },
         "missing": {
           "value": 80.0,
@@ -2053,7 +2053,7 @@
         },
         "heat": {
           "value": 16.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -2231,7 +2231,7 @@
         },
         "heat": {
           "value": 16.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -2409,7 +2409,7 @@
         },
         "heat": {
           "value": 16.71,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -2587,7 +2587,7 @@
         },
         "heat": {
           "value": 16.43,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -2765,7 +2765,7 @@
         },
         "heat": {
           "value": 16.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -2943,7 +2943,7 @@
         },
         "heat": {
           "value": 15.71,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -3121,7 +3121,7 @@
         },
         "heat": {
           "value": 15.0,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -3299,7 +3299,7 @@
         },
         "heat": {
           "value": 14.57,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -3477,7 +3477,7 @@
         },
         "heat": {
           "value": 14.71,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -3655,7 +3655,7 @@
         },
         "heat": {
           "value": 14.86,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -3833,7 +3833,7 @@
         },
         "heat": {
           "value": 15.57,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -4011,7 +4011,7 @@
         },
         "heat": {
           "value": 15.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -4189,7 +4189,7 @@
         },
         "heat": {
           "value": 14.0,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -4367,7 +4367,7 @@
         },
         "heat": {
           "value": 14.57,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -4545,7 +4545,7 @@
         },
         "heat": {
           "value": 15.14,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -4723,7 +4723,7 @@
         },
         "heat": {
           "value": 15.0,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -4901,7 +4901,7 @@
         },
         "heat": {
           "value": 15.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -5079,7 +5079,7 @@
         },
         "heat": {
           "value": 15.43,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -5257,7 +5257,7 @@
         },
         "heat": {
           "value": 14.86,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -5435,7 +5435,7 @@
         },
         "heat": {
           "value": 14.71,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -5613,7 +5613,7 @@
         },
         "heat": {
           "value": 14.86,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -5791,7 +5791,7 @@
         },
         "heat": {
           "value": 15.0,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -5969,7 +5969,7 @@
         },
         "heat": {
           "value": 15.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -6147,7 +6147,7 @@
         },
         "heat": {
           "value": 16.57,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -6325,7 +6325,7 @@
         },
         "heat": {
           "value": 16.57,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -6503,7 +6503,7 @@
         },
         "heat": {
           "value": 16.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -6681,7 +6681,7 @@
         },
         "heat": {
           "value": 16.14,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -6859,7 +6859,7 @@
         },
         "heat": {
           "value": 16.0,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -7037,7 +7037,7 @@
         },
         "heat": {
           "value": 15.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -7215,7 +7215,7 @@
         },
         "heat": {
           "value": 13.86,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -7393,7 +7393,7 @@
         },
         "heat": {
           "value": 12.86,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -7571,7 +7571,7 @@
         },
         "heat": {
           "value": 12.86,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -7749,7 +7749,7 @@
         },
         "heat": {
           "value": 15.14,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -7927,7 +7927,7 @@
         },
         "heat": {
           "value": 16.71,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -8105,7 +8105,7 @@
         },
         "heat": {
           "value": 17.43,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -8283,7 +8283,7 @@
         },
         "heat": {
           "value": 17.14,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -8461,8 +8461,8 @@
         },
         "heat": {
           "value": 15.86,
-          "median": 16.0,
-          "status": "negative"
+          "median": 15.86,
+          "status": "positive"
         },
         "missing": {
           "value": 80.0,
@@ -8639,7 +8639,7 @@
         },
         "heat": {
           "value": 16.86,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -8817,7 +8817,7 @@
         },
         "heat": {
           "value": 16.71,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -8995,7 +8995,7 @@
         },
         "heat": {
           "value": 16.43,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -9173,7 +9173,7 @@
         },
         "heat": {
           "value": 16.57,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -9351,7 +9351,7 @@
         },
         "heat": {
           "value": 16.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -9529,7 +9529,7 @@
         },
         "heat": {
           "value": 16.29,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -9707,7 +9707,7 @@
         },
         "heat": {
           "value": 17.0,
-          "median": 16.0,
+          "median": 15.86,
           "status": "neutral"
         },
         "missing": {
@@ -9885,7 +9885,7 @@
         },
         "heat": {
           "value": 16.71,
-          "median": 16.0,
+          "median": 15.86,
           "status": "positive"
         },
         "missing": {
@@ -10063,7 +10063,7 @@
         },
         "heat": {
           "value": 15.71,
-          "median": 16.0,
+          "median": 15.86,
           "status": "negative"
         },
         "missing": {
@@ -10082,77 +10082,255 @@
           "status": "positive"
         }
       }
+    },
+    {
+      "issue": "26150",
+      "strategy": "A-均衡统计型",
+      "recommend": {
+        "front": [
+          1,
+          5,
+          24,
+          32,
+          33
+        ],
+        "back": [
+          8,
+          12
+        ],
+        "score_total": null
+      },
+      "actual": {
+        "front": [
+          2,
+          5,
+          23,
+          32,
+          35
+        ],
+        "back": [
+          8,
+          9
+        ]
+      },
+      "result": {
+        "front_hit": 2,
+        "back_hit": 1,
+        "total_hit": 3,
+        "distance_score": 4
+      },
+      "factor_review": {}
+    },
+    {
+      "issue": "26150",
+      "strategy": "B-冷热组合型",
+      "recommend": {
+        "front": [
+          1,
+          22,
+          24,
+          25,
+          27
+        ],
+        "back": [
+          5,
+          7
+        ],
+        "score_total": null
+      },
+      "actual": {
+        "front": [
+          2,
+          5,
+          23,
+          32,
+          35
+        ],
+        "back": [
+          8,
+          9
+        ]
+      },
+      "result": {
+        "front_hit": 0,
+        "back_hit": 0,
+        "total_hit": 0,
+        "distance_score": 7
+      },
+      "factor_review": {}
+    },
+    {
+      "issue": "26150",
+      "strategy": "C-纯随机娱乐型",
+      "recommend": {
+        "front": [
+          4,
+          5,
+          6,
+          11,
+          17
+        ],
+        "back": [
+          1,
+          9
+        ],
+        "score_total": null
+      },
+      "actual": {
+        "front": [
+          2,
+          5,
+          23,
+          32,
+          35
+        ],
+        "back": [
+          8,
+          9
+        ]
+      },
+      "result": {
+        "front_hit": 1,
+        "back_hit": 1,
+        "total_hit": 2,
+        "distance_score": 5
+      },
+      "factor_review": {}
+    },
+    {
+      "issue": "26150",
+      "strategy": "D-综合评分型",
+      "recommend": {
+        "front": [
+          6,
+          12,
+          19,
+          27,
+          35
+        ],
+        "back": [
+          8,
+          11
+        ],
+        "score_total": 41.26
+      },
+      "actual": {
+        "front": [
+          2,
+          5,
+          23,
+          32,
+          35
+        ],
+        "back": [
+          8,
+          9
+        ]
+      },
+      "result": {
+        "front_hit": 1,
+        "back_hit": 1,
+        "total_hit": 2,
+        "distance_score": 5
+      },
+      "factor_review": {
+        "inherit": {
+          "value": 0.0,
+          "median": 0.0,
+          "status": "positive"
+        },
+        "heat": {
+          "value": 14.43,
+          "median": 15.86,
+          "status": "negative"
+        },
+        "missing": {
+          "value": 80.0,
+          "median": 80.0,
+          "status": "positive"
+        },
+        "trend": {
+          "value": 49.69,
+          "median": 49.02,
+          "status": "positive"
+        },
+        "structure": {
+          "value": 42.44,
+          "median": 42.42,
+          "status": "positive"
+        }
+      }
     }
   ],
   "factor_performance": {
     "inherit": {
-      "times": 56,
-      "positive": 42,
+      "times": 57,
+      "positive": 43,
       "neutral": 14,
       "negative": 0,
-      "score": 0.75
+      "score": 0.754
     },
     "heat": {
-      "times": 56,
-      "positive": 17,
+      "times": 57,
+      "positive": 19,
       "neutral": 11,
-      "negative": 28,
-      "score": 0.304
+      "negative": 27,
+      "score": 0.333
     },
     "missing": {
-      "times": 56,
-      "positive": 41,
+      "times": 57,
+      "positive": 42,
       "neutral": 13,
       "negative": 2,
-      "score": 0.732
+      "score": 0.737
     },
     "trend": {
-      "times": 56,
-      "positive": 22,
+      "times": 57,
+      "positive": 23,
       "neutral": 6,
       "negative": 28,
-      "score": 0.393
+      "score": 0.404
     },
     "structure": {
-      "times": 56,
-      "positive": 18,
+      "times": 57,
+      "positive": 19,
       "neutral": 10,
       "negative": 28,
-      "score": 0.321
+      "score": 0.333
     }
   },
   "strategy_rank": {
     "A": {
-      "avg_hit": 1.0,
+      "avg_hit": 1.034,
       "best_hit": 3,
-      "total_distance": 342,
-      "factor_score": 0.5
+      "total_distance": 346,
+      "factor_score": 0.512
     },
     "B": {
-      "avg_hit": 0.912,
+      "avg_hit": 0.897,
       "best_hit": 2,
-      "total_distance": 347,
-      "factor_score": 0.5
+      "total_distance": 354,
+      "factor_score": 0.512
     },
     "C": {
-      "avg_hit": 1.246,
+      "avg_hit": 1.259,
       "best_hit": 3,
-      "total_distance": 328,
-      "factor_score": 0.5
+      "total_distance": 333,
+      "factor_score": 0.512
     },
     "D": {
-      "avg_hit": 1.143,
+      "avg_hit": 1.158,
       "best_hit": 3,
-      "total_distance": 328,
-      "factor_score": 0.5
+      "total_distance": 333,
+      "factor_score": 0.512
     }
   },
   "conclusion": [
     "inherit 因素表现正常（命中率 75%）",
-    "heat 因素表现正常（命中率 30%）",
-    "missing 因素表现正常（命中率 73%）",
-    "trend 因素表现正常（命中率 39%）",
-    "structure 因素表现正常（命中率 32%）"
+    "heat 因素表现正常（命中率 33%）",
+    "missing 因素表现正常（命中率 74%）",
+    "trend 因素表现正常（命中率 40%）",
+    "structure 因素表现正常（命中率 33%）"
   ],
   "next_review_points": []
 }
